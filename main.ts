@@ -1,6 +1,8 @@
 // Late Again: Funniest One-Line Excuse
 // Writes one funny one-line excuse for being late to work to /output/entry.txt.
 // Stdlib only; no network, no input files.
+// One-liner excuse: a toddler, a toy oven, and car keys.
+// Kept as a single sentence so the output stays one line.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
